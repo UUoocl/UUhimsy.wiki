@@ -1,0 +1,28 @@
+
+# Using F13 - F24 keys
+The keyboard keys F13 - F24 are useful as Hotkey triggers.  
+MacOS and Windows support these keys are supported, but these keys are not on most keyboards. 
+
+These keys can be accessed by reassigning keys.
+
+## Software options
+### Windows
+Microsoft PowerToys features a Key Manager that can be configured for F13-F24. 
+
+PowerToys Keymanager file location 
+```
+"%USERPROFILE%\AppData\Local\Microsoft\PowerToys\Keyboard Manager\default.json"
+```
+
+ replace the default.json file's content with the key mapping file in this repo.
+
+ ### MacOS
+ MacOS includes an Accessible Keyboard app. 
+
+ Download the [Accessibility Keyboard Panel](https://github.com/UUoocl/UUhimsy/tree/main/Accessibility_Keyboard_Panels/Accessibility%20Keyboard%20Panel%20F13%20to%20F20.ascconfig/Contents) include in this repo
+
+ ## Hardware Options
+
+ - **[Epomaker VIAL Adapter](https://epomaker.com/products/epomaker-vial-adapter)**  allows USB keyboard keys to be remapped. Simply connect it with your keyboard and plug it to your computer, then you can open the [vial.rocks](https://vial.rocks/) to "remap" the keys easily.
+
+- stream deck
