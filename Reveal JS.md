@@ -1,14 +1,9 @@
 
 ### Navigate to Slide by Name
-```javascript
 
-```
-//Get slides attributes `Reveal.getSlidesAttributes();`
-Filter the 
 
 ```javascript
 
-const slidesAttributes = Reveal.getSlidesAttributes();
 
 Reveal.on('ready', (event) => {
 	slidesAttributes = Reveal.getSlidesAttributes();	
@@ -22,13 +17,6 @@ obs.on(CustomEvent, (event) => {
 
 }
 
-```
-
-```slide
-{
-slide: [[Reveal demo deck]],
-page: 0
-}
 ```
 
 ## Reveal for Obsidian
